@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-10-30T06:21:54+00:00",
+  "fetched": "2026-11-30T18:03:30+00:00",
   "feeds": {
     "web.dev": {
       "url": "https://web.dev/static/blog/feed.xml",
@@ -115,6 +115,46 @@
       "url": "https://www.smashingmagazine.com/feed/",
       "items": [
         {
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "updated": "Mon, 30 Nov 2026 10:00:00 GMT"
+        },
+        {
+          "title": "Meet AI 2027 Conference (Dec 1)",
+          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+          "updated": "Tue, 17 Nov 2026 12:00:00 GMT"
+        },
+        {
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
+          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
+          "updated": "Tue, 17 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
+          "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
+          "updated": "Thu, 12 Nov 2026 10:00:00 GMT"
+        },
+        {
+          "title": "A New Community For In-House UX People",
+          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
+          "updated": "Fri, 06 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Making Immersive LLM Chat Experiences More Accessible",
+          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+          "updated": "Thu, 05 Nov 2026 13:00:00 GMT"
+        },
+        {
+          "title": "Modern CSS Might Make Your Front-End More Complex",
+          "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
+          "updated": "Tue, 03 Nov 2026 10:00:00 GMT"
+        },
+        {
+          "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
+          "link": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
+          "updated": "Sat, 31 Oct 2026 08:00:00 GMT"
+        },
+        {
           "title": "Accordion Icons: Which Work Best?",
           "link": "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best/",
           "updated": "Fri, 23 Oct 2026 13:00:00 GMT"
@@ -148,46 +188,6 @@
           "title": "Building A UX ROI Case That Survives The Boardroom",
           "link": "https://smashingmagazine.com/2026/09/building-ux-roi-case-survives-boardroom/",
           "updated": "Fri, 11 Sep 2026 13:00:00 GMT"
-        },
-        {
-          "title": "The Death Of The Button: Why The Best Interface Is No Interface",
-          "link": "https://smashingmagazine.com/2026/09/death-button-why-best-interface-is-no-interface/",
-          "updated": "Wed, 09 Sep 2026 10:00:00 GMT"
-        },
-        {
-          "title": "The Many Faces Of September (2026 Wallpapers Edition)",
-          "link": "https://smashingmagazine.com/2026/08/desktop-wallpaper-calendars-september-2026/",
-          "updated": "Mon, 31 Aug 2026 11:00:00 GMT"
-        },
-        {
-          "title": "Rethinking Data Visualisation: A UX Approach To Dashboards That Actually Drives Decisions",
-          "link": "https://smashingmagazine.com/2026/08/rethinking-data-visualisation-ux-approach-dashboards/",
-          "updated": "Wed, 26 Aug 2026 13:00:00 GMT"
-        },
-        {
-          "title": "Why Your Website Should Never Stop Changing",
-          "link": "https://smashingmagazine.com/2026/08/why-website-should-never-stop-changing/",
-          "updated": "Tue, 25 Aug 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Timing Charts: A Blueprint For SMIL Animations",
-          "link": "https://smashingmagazine.com/2026/08/timing-charts-blueprint-smil-animations/",
-          "updated": "Thu, 20 Aug 2026 13:00:00 GMT"
-        },
-        {
-          "title": "New EU Guidelines For AI Labelling",
-          "link": "https://smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/",
-          "updated": "Thu, 13 Aug 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Building Tactile UX: Honoring Intentional Design With Lottie",
-          "link": "https://smashingmagazine.com/2026/08/building-tactile-ux-honoring-intentional-design-lottie/",
-          "updated": "Tue, 11 Aug 2026 10:00:00 GMT"
-        },
-        {
-          "title": "How Baseline Can Help You Ship Less JavaScript",
-          "link": "https://smashingmagazine.com/2026/08/how-baseline-can-help-ship-less-javascript/",
-          "updated": "Fri, 07 Aug 2026 13:00:00 GMT"
         }
       ]
     },
@@ -195,85 +195,90 @@
       "url": "https://css-tricks.com/feed/",
       "items": [
         {
-          "title": "The Frankenstein Table",
-          "link": "https://css-tricks.com/the-frankenstein-table/",
-          "updated": "Thu, 29 Oct 2026 13:47:08 +0000"
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "updated": "Mon, 30 Nov 2026 14:51:09 +0000"
         },
         {
-          "title": "What’s !important #19: CSS Refraction Effects, Scroll State Queries, @custom-media, and More",
-          "link": "https://css-tricks.com/whats-important-19/",
-          "updated": "Tue, 27 Oct 2026 15:09:16 +0000"
+          "title": "Using light-dark() without getting caught out",
+          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+          "updated": "Fri, 27 Nov 2026 16:01:31 +0000"
         },
         {
-          "title": "CSS-Tricks has a new owner!",
-          "link": "https://css-tricks.com/css-tricks-has-a-new-owner/",
-          "updated": "Mon, 26 Oct 2026 15:29:36 +0000"
+          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+          "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+          "updated": "Wed, 25 Nov 2026 15:32:42 +0000"
         },
         {
-          "title": "Let’s Use the Emergent CSS random() Function in all the Browsers",
-          "link": "https://css-tricks.com/css-random-function-polyfill/",
-          "updated": "Mon, 31 Aug 2026 15:12:19 +0000"
+          "title": "Style Queries as Conditional Modifiers",
+          "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+          "updated": "Wed, 25 Nov 2026 14:06:34 +0000"
         },
         {
-          "title": "What’s !important #18: <geolocation>, Syntax ::highlight()ing, named-feature(), and More",
-          "link": "https://css-tricks.com/whats-important-18/",
-          "updated": "Mon, 31 Aug 2026 14:08:55 +0000"
+          "title": "Using Fallbacks for a Robust Front-End",
+          "link": "https://css-tricks.com/using-frontend-fallbacks/",
+          "updated": "Mon, 23 Nov 2026 14:21:44 +0000"
         },
         {
-          "title": "Creating Web Widgets Using the Document Picture-in-Picture API",
-          "link": "https://css-tricks.com/creating-web-widgets-using-the-document-picture-in-picture-api/",
-          "updated": "Thu, 27 Aug 2026 14:41:06 +0000"
+          "title": "Dev Material Archive",
+          "link": "https://css-tricks.com/dev-material-archive/",
+          "updated": "Mon, 23 Nov 2026 14:18:50 +0000"
         },
         {
-          "title": "animation-trigger",
-          "link": "https://css-tricks.com/almanac/properties/a/animation-trigger/",
-          "updated": "Wed, 26 Aug 2026 15:38:41 +0000"
+          "title": "Andy Clarke answers six questions about Standout Designs for the Web",
+          "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
+          "updated": "Fri, 20 Nov 2026 15:03:47 +0000"
         },
         {
-          "title": "MicroLighter: Syntax Highlighter",
-          "link": "https://css-tricks.com/microlighter-syntax-highlighter/",
-          "updated": "Tue, 25 Aug 2026 14:10:34 +0000"
+          "title": "scroll-state()",
+          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
+          "updated": "Thu, 19 Nov 2026 14:57:54 +0000"
         },
         {
-          "title": "WordPress PHP-Only Block Registration",
-          "link": "https://css-tricks.com/wordpress-php-block-registration/",
-          "updated": "Mon, 24 Aug 2026 13:54:02 +0000"
+          "title": "When Everything Has Changed, What Do We Do Next?",
+          "link": "https://css-tricks.com/when-everything-has-changed/",
+          "updated": "Wed, 18 Nov 2026 14:55:21 +0000"
         },
         {
-          "title": "Resolved: CSS Class Prefix Selector",
-          "link": "https://css-tricks.com/resolved-css-class-prefix-selector/",
-          "updated": "Fri, 21 Aug 2026 15:13:03 +0000"
+          "title": "Staggering Scroll-Driven Animations with animation-range-start",
+          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
+          "updated": "Mon, 16 Nov 2026 16:47:05 +0000"
         },
         {
-          "title": "CSS Navigation Matching, Early Days",
-          "link": "https://css-tricks.com/css-navigation-matching-early-days/",
-          "updated": "Wed, 19 Aug 2026 14:44:41 +0000"
+          "title": "10 Big Ol’ 2027 Black Friday Deals",
+          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
+          "updated": "Fri, 13 Nov 2026 14:05:24 +0000"
         },
         {
-          "title": "WordPress.com Student Plan",
-          "link": "https://css-tricks.com/wordpress-student-plan/",
-          "updated": "Wed, 19 Aug 2026 08:50:00 +0000"
+          "title": "Beyond 12 Columns: Designing Layouts With Personality",
+          "link": "https://css-tricks.com/beyond-12-columns/",
+          "updated": "Thu, 12 Nov 2026 16:06:55 +0000"
         },
         {
-          "title": "Dark mode toggles: two states are enough",
-          "link": "https://css-tricks.com/dark-mode-toggles-two-states-are-enough/",
-          "updated": "Mon, 17 Aug 2026 14:15:50 +0000"
+          "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
+          "link": "https://css-tricks.com/css-using-declarations-just-once/",
+          "updated": "Tue, 10 Nov 2026 16:42:18 +0000"
         },
         {
-          "title": "What’s !important #17: Custom Highlight API, CSS Navigation Matching, Fixing text-stroke, and More",
-          "link": "https://css-tricks.com/whats-important-17/",
-          "updated": "Fri, 14 Aug 2026 14:01:51 +0000"
+          "title": "CSS-Tricks, Version 20",
+          "link": "https://css-tricks.com/css-tricks-version-20/",
+          "updated": "Mon, 09 Nov 2026 15:49:48 +0000"
         },
         {
-          "title": "Blocked aria-hidden: The Warning is Right, and Every Fix You’ve Found is Wrong",
-          "link": "https://css-tricks.com/blocked-aria-hidden-fix/",
-          "updated": "Wed, 12 Aug 2026 13:43:56 +0000"
+          "title": "RSS Club: CSS-Tricks Redesign Preview",
+          "link": "https://css-tricks.com/css-tricks-redesign-preview/",
+          "updated": "Fri, 06 Nov 2026 18:52:59 +0000"
         }
       ]
     },
     "Josh Comeau": {
       "url": "https://www.joshwcomeau.com/rss.xml",
       "items": [
+        {
+          "title": "My Favourite Black Friday Deals",
+          "link": "https://www.joshwcomeau.com/blog/black-friday-2026/",
+          "updated": "Sun, 29 Nov 2026 12:15:00 GMT"
+        },
         {
           "title": "The Future of CSS ✨",
           "link": "https://www.joshwcomeau.com/css/interop-2027/",
@@ -343,11 +348,6 @@
           "title": "Partial Keyframes",
           "link": "https://www.joshwcomeau.com/animation/partial-keyframes/",
           "updated": "Tue, 10 Jun 2025 11:00:00 GMT"
-        },
-        {
-          "title": "The Height Enigma",
-          "link": "https://www.joshwcomeau.com/css/height-enigma/",
-          "updated": "Mon, 12 May 2025 11:30:00 GMT"
         }
       ]
     },
@@ -435,85 +435,115 @@
       "url": "https://vercel.com/atom",
       "items": [
         {
-          "title": "Strix now supports Vercel AI Gateway",
-          "link": "https://vercel.com/changelog/strix-now-supports-vercel-ai-gateway",
-          "updated": "2026-10-29T18:44:00.000Z"
+          "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+          "link": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+          "updated": "2026-11-30T05:00:00.000Z"
         },
         {
-          "title": "IP geolocation now covers more visitors at higher resolution",
-          "link": "https://vercel.com/changelog/improved-ip-geolocation-data",
-          "updated": "2026-10-29T17:00:00.000Z"
+          "title": "Standard builds for existing Pro teams have moved to usage-based billing",
+          "link": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+          "updated": "2026-11-25T08:00:00.000Z"
         },
         {
-          "title": "Vercel Flags starts 7x faster and no longer extends function duration",
-          "link": "https://vercel.com/changelog/vercel-flags-starts-7x-faster-and-no-longer-extends-function-duration",
-          "updated": "2026-10-29T06:00:00.000Z"
+          "title": "How Cozey turns its operators into software builders on Vercel",
+          "link": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
+          "updated": "2026-11-25T05:00:00.000Z"
         },
         {
-          "title": "The fx adapter now runs the harness on the host",
-          "link": "https://vercel.com/changelog/fx-harness-adapter-now-separates-host-and-sandbox",
-          "updated": "2026-10-29T06:00:00.000Z"
+          "title": "Workflow is 10x faster, again",
+          "link": "https://vercel.com/changelog/workflows-speculative-execution",
+          "updated": "2026-11-25T00:00:00.000Z"
         },
         {
-          "title": "Node.js 26 LTS is now Generally Available on Vercel",
-          "link": "https://vercel.com/changelog/node-js-26-lts-is-now-generally-available-on-vercel",
-          "updated": "2026-10-29T00:00:00.000Z"
+          "title": "All Sandbox runtimes now use Vercel Managed Images",
+          "link": "https://vercel.com/changelog/all-sandbox-runtimes-now-use-vercel-managed-images",
+          "updated": "2026-11-24T18:00:00.000Z"
         },
         {
-          "title": "Vercel Connect adds webhook triggers for more providers",
-          "link": "https://vercel.com/changelog/vercel-connect-adds-webhook-triggers-for-more-providers",
-          "updated": "2026-10-29T00:00:00.000Z"
+          "title": "AWS PrivateLink endpoints are now available on Secure Compute",
+          "link": "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
+          "updated": "2026-11-24T09:54:00.000Z"
         },
         {
-          "title": "Control AI crawlers and assistants separately in Vercel Firewall",
-          "link": "https://vercel.com/changelog/block-ai-crawlers-and-assistants-independently-with-managed-rules",
-          "updated": "2026-10-29T00:00:00.000Z"
+          "title": "Flags SDK now works on Vercel without FLAGS_SECRET",
+          "link": "https://vercel.com/changelog/flags-sdk-now-works-on-vercel-without-flags-secret",
+          "updated": "2026-11-24T05:00:00.000Z"
         },
         {
-          "title": "Vercel Plugin is now available in Antigravity",
-          "link": "https://vercel.com/changelog/vercel-plugin-is-now-available-in-antigravity",
-          "updated": "2026-10-29T00:00:00.000Z"
+          "title": "Agents can now manage AI Gateway through Vercel MCP",
+          "link": "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp",
+          "updated": "2026-11-24T05:00:00.000Z"
         },
         {
-          "title": "Mistral Large 4 updated weights and lower pricing on AI Gateway",
-          "link": "https://vercel.com/changelog/mistral-large-4-updated-weights-and-lower-pricing-on-ai-gateway",
-          "updated": "2026-10-29T00:00:00.000Z"
+          "title": "Delete a run's data on demand in Workflow SDK",
+          "link": "https://vercel.com/changelog/delete-run-data-workflow-sdk",
+          "updated": "2026-11-24T05:00:00.000Z"
         },
         {
-          "title": "Vercel CI is now in beta",
-          "link": "https://vercel.com/changelog/vercel-ci-is-now-in-beta",
-          "updated": "2026-10-28T19:00:00.000Z"
+          "title": "Inkling 2 Mini now available on AI Gateway",
+          "link": "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
+          "updated": "2026-11-24T00:00:00.000Z"
         },
         {
-          "title": "Box Mount now runs in Vercel Sandbox",
-          "link": "https://vercel.com/changelog/box-mount-now-runs-in-vercel-sandbox",
-          "updated": "2026-10-28T18:00:00.000Z"
+          "title": "AI Gateway now runs canary ZDR audits",
+          "link": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
+          "updated": "2026-11-23T06:19:00.000Z"
         },
         {
-          "title": "Vercel Container Registry now supports 2 GB compressed image layers",
-          "link": "https://vercel.com/changelog/vercel-container-registry-now-supports-2-gb-compressed-image-layers-new",
-          "updated": "2026-10-28T09:32:00.000Z"
+          "title": "Kazunari Hanao joins Vercel as Country Manager, Japan",
+          "link": "https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan",
+          "updated": "2026-11-23T05:00:00.000Z"
         },
         {
-          "title": "Introducing Virtual Models on AI Gateway",
-          "link": "https://vercel.com/blog/ai-gateway-virtual-models",
-          "updated": "2026-10-28T07:25:00.000Z"
+          "title": "Vercel日本法人の代表に花尾和成が就任いたしました",
+          "link": "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan",
+          "updated": "2026-11-23T05:00:00.000Z"
         },
         {
-          "title": "Introducing Vercel CI",
-          "link": "https://vercel.com/blog/introducing-vercel-ci",
-          "updated": "2026-10-28T07:00:00.000Z"
+          "title": "Introducing Audited ZDR on AI Gateway",
+          "link": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+          "updated": "2026-11-23T05:00:00.000Z"
         },
         {
-          "title": "Vercel Agent can now validate alerts before paging",
-          "link": "https://vercel.com/changelog/vercel-agent-can-now-validate-alerts-before-paging-you",
-          "updated": "2026-10-28T06:00:00.000Z"
+          "title": "AI Gateway now supports extraction models",
+          "link": "https://vercel.com/changelog/ai-gateway-now-supports-extraction-models",
+          "updated": "2026-11-23T05:00:00.000Z"
         }
       ]
     },
     "WebKit blog": {
       "url": "https://webkit.org/feed/",
       "items": [
+        {
+          "title": "Global Privacy Control (GPC) WebKit API",
+          "link": "https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/",
+          "updated": "Wed, 18 Nov 2026 23:25:25 +0000"
+        },
+        {
+          "title": "Release Notes for Safari Technology Preview 257",
+          "link": "https://webkit.org/blog/18652/release-notes-for-safari-technology-preview-257/",
+          "updated": "Wed, 18 Nov 2026 22:31:35 +0000"
+        },
+        {
+          "title": "Introducing spatial CSS: A developer preview",
+          "link": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/",
+          "updated": "Mon, 16 Nov 2026 23:45:44 +0000"
+        },
+        {
+          "title": "Safari on Apple HomeView",
+          "link": "https://webkit.org/blog/18608/safari-on-apple-homeview/",
+          "updated": "Fri, 13 Nov 2026 21:00:25 +0000"
+        },
+        {
+          "title": "Release Notes for Safari Technology Preview 256",
+          "link": "https://webkit.org/blog/18602/release-notes-for-safari-technology-preview-256/",
+          "updated": "Thu, 05 Nov 2026 00:09:57 +0000"
+        },
+        {
+          "title": "Introducing Adaptive Dark Mode",
+          "link": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
+          "updated": "Tue, 03 Nov 2026 18:00:35 +0000"
+        },
         {
           "title": "WebKit Features for Safari 27.2",
           "link": "https://webkit.org/blog/18515/webkit-features-for-safari-27-2/",
@@ -533,36 +563,6 @@
           "title": "Blocking Identity Resolution Infrastructure",
           "link": "https://webkit.org/blog/18438/blocking-identity-resolution-infrastructure/",
           "updated": "Mon, 19 Oct 2026 17:50:24 +0000"
-        },
-        {
-          "title": "Release Notes for Safari Technology Preview 254",
-          "link": "https://webkit.org/blog/18420/release-notes-for-safari-technology-preview-254/",
-          "updated": "Thu, 08 Oct 2026 23:29:40 +0000"
-        },
-        {
-          "title": "Release Notes for Safari Technology Preview 253",
-          "link": "https://webkit.org/blog/18357/release-notes-for-safari-technology-preview-253/",
-          "updated": "Wed, 23 Sep 2026 21:46:47 +0000"
-        },
-        {
-          "title": "WebKit Features for Safari 27.0",
-          "link": "https://webkit.org/blog/18325/webkit-features-for-safari-27-0/",
-          "updated": "Thu, 17 Sep 2026 11:30:41 +0000"
-        },
-        {
-          "title": "Release Notes for Safari Technology Preview 252",
-          "link": "https://webkit.org/blog/18304/release-notes-for-safari-technology-preview-252/",
-          "updated": "Fri, 11 Sep 2026 17:02:22 +0000"
-        },
-        {
-          "title": "Submit your ideas for Interop 2027",
-          "link": "https://webkit.org/blog/18283/submit-your-ideas-for-interop-2027/",
-          "updated": "Thu, 03 Sep 2026 21:53:33 +0000"
-        },
-        {
-          "title": "Fixing Top-Level Await in Safari",
-          "link": "https://webkit.org/blog/18227/fixing-top-level-await-in-safari/",
-          "updated": "Wed, 02 Sep 2026 17:05:29 +0000"
         }
       ]
     },
